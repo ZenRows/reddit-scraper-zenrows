@@ -1,0 +1,108 @@
+{
+  "comments": [
+    {
+      "author_avatar_url": "[REDACTED]",
+      "author_profile_url": "[REDACTED]",
+      "author_username": "[REDACTED]",
+      "body": "[REDACTED]",
+      "created_at": "2026-09-27T13:20:30.453Z",
+      "depth": null,
+      "id": "[REDACTED]",
+      "is_op": null,
+      "parent_id": null,
+      "permalink": "[REDACTED]",
+      "score": 2
+    },
+    {
+      "author_avatar_url": "[REDACTED]",
+      "author_profile_url": "[REDACTED]",
+      "author_username": "[REDACTED]",
+      "body": "[REDACTED]",
+      "created_at": "2026-09-27T03:56:00.062Z",
+      "depth": null,
+      "id": "[REDACTED]",
+      "is_op": null,
+      "parent_id": null,
+      "permalink": "[REDACTED]",
+      "score": 1
+    },
+    {
+      "author_avatar_url": "[REDACTED]",
+      "author_profile_url": "[REDACTED]",
+      "author_username": "[REDACTED]",
+      "body": "[REDACTED]",
+      "created_at": "2026-09-27T05:25:04.092Z",
+      "depth": null,
+      "id": "[REDACTED]",
+      "is_op": null,
+      "parent_id": "t1_pcb90kk",
+      "permalink": "[REDACTED]",
+      "score": 1
+    },
+    {
+      "author_avatar_url": "[REDACTED]",
+      "author_profile_url": "[REDACTED]",
+      "author_username": "[REDACTED]",
+      "body": "[REDACTED]",
+      "created_at": "2026-09-27T17:13:25.365Z",
+      "depth": 1,
+      "id": "[REDACTED]",
+      "is_op": null,
+      "parent_id": "t1_pcb90kk",
+      "permalink": "[REDACTED]",
+      "score": 2
+    },
+    {
+      "author_avatar_url": "[REDACTED]",
+      "author_profile_url": "[REDACTED]",
+      "author_username": "[REDACTED]",
+      "body": "[REDACTED]",
+      "created_at": "2026-09-27T23:04:21.544Z",
+      "depth": null,
+      "id": "[REDACTED]",
+      "is_op": null,
+      "parent_id": null,
+      "permalink": "[REDACTED]",
+      "score": 1
+    },
+    {
+      "author_avatar_url": "[REDACTED]",
+      "author_profile_url": "[REDACTED]",
+      "author_username": "[REDACTED]",
+      "body": "[REDACTED]",
+      "created_at": "2026-10-01T02:40:59.148Z",
+      "depth": null,
+      "id": "[REDACTED]",
+      "is_op": null,
+      "parent_id": null,
+      "permalink": "[REDACTED]",
+      "score": 1
+    }
+  ],
+  "post": {
+    "author_avatar_url": "https://styles.redditmedia.com/t5_1yz875/styles/profileIcon_klqlly9fc4l41.png?width=64&height=64&frame=1&auto=webp&crop=64%3A64%2Csmart&s=4cd002de4de73dc33950158eb385a54026d627e1",
+    "author_profile_url": "https://www.reddit.com/user/AutoModerator/",
+    "author_username": "AutoModerator",
+    "comment_count": 11,
+    "created_at": "2026-09-27T00:00:05.998Z",
+    "external_description": null,
+    "external_domain": "self.Python",
+    "external_url": null,
+    "id": "t3_1wr5g87",
+    "permalink": "/r/Python/comments/1wr5g87/sunday_daily_thread_whats_everyone_working_on/",
+    "post_type": "text",
+    "score": 9,
+    "thumbnail_url": null,
+    "title": "Sunday Daily Thread: What's everyone working on this week?",
+    "upvote_ratio": 1
+  },
+  "subreddit": {
+    "description": "The largest Python community for Reddit! Stay up to date with the latest news, packages, and meta information relating to the Python programming language. \n---\nIf you have questions or are new to Python use r/LearnPython",
+    "icon_url": "https://styles.redditmedia.com/t5_2qh0y/styles/communityIcon_lctik80p96tg1.png?width=32&height=32&frame=1&auto=webp&s=6084cfd01e13bf8e47edf4e3d5238a555d9a27e0",
+    "id": "t5_2qh0y",
+    "name": "Python",
+    "prefixed_name": "r/Python",
+    "subscriber_count": 1526454,
+    "url": "https://www.reddit.com/r/Python/"
+  }
+}
